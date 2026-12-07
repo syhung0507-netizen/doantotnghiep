@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+logs/*.log
+
+# Local environments and tool caches
+.venv*/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PCB datasets, captured images, and generated inspection output
+/datasets/
+/results/
+/captures/
+/images/
+/logs/*
+/1141.bmp
+/727.bmp
+/tmp_*.jpg
